@@ -1,12 +1,14 @@
 # Concurso Simulator
 
+**[⬇ Baixar Concurso Simulator para Windows 64 bits](https://github.com/Marotovski/concurso-simulator-github/releases/download/v0.1.0-alpha.2/Concurso-Simulator-0.1.0-alpha.2-windows-x64.zip)** · [Ver a release](https://github.com/Marotovski/concurso-simulator-github/releases/tag/v0.1.0-alpha.2)
+
 Aplicativo gratuito para estudar para concursos. Organize suas questões, pratique com ou sem consulta e acompanhe seus acertos por matéria. O programa abre no navegador do computador e guarda seus dados localmente.
 
 ## Baixar e usar no Windows
 
 **Versão de teste: `0.1.0-alpha.2` · Windows 10/11 de 64 bits (x64).**
 
-1. Na seção **Releases** do GitHub, baixe `Concurso-Simulator-0.1.0-alpha.2-windows-x64.zip`. Escolha esse arquivo na lista de downloads da versão.
+1. Use o link **Baixar Concurso Simulator para Windows 64 bits** acima. O arquivo **Source code (zip)** não inclui o executável.
 2. Clique com o botão direito no ZIP e escolha **Extrair tudo**. Abra a pasta extraída.
 3. Dê dois cliques em **Concurso Simulator.exe**. Na primeira abertura, escolha **Começar com a prova de exemplo** ou **Começar com banco vazio**.
 
