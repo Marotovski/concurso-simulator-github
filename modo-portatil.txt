@@ -1,0 +1,2 @@
+Este arquivo faz o Concurso Simulator guardar o banco, os anexos e os backups
+na subpasta BancoQuestoes desta instalação. Mantenha-o junto ao programa.

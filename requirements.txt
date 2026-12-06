@@ -1,0 +1,2 @@
+# 1.54 corrige o CVE-2026-33682 no Windows.
+streamlit>=1.54.0
