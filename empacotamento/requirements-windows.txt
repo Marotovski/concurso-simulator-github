@@ -1,0 +1,2 @@
+# Versões testadas para o Windows x64; mantenha as licenças incluídas nos wheels.
+streamlit==1.68.0

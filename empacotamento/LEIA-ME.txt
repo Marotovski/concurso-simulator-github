@@ -1,0 +1,13 @@
+CONCURSO SIMULATOR — Windows 64 bits
+
+Extraia todo o ZIP para uma pasta sua. Abra Concurso Simulator.exe.
+O programa abre no navegador e funciona sem internet. Não requer Python,
+conta nem instalação. Para fechar, use Encerrar na janela do programa.
+
+No primeiro acesso, escolha a prova de exemplo (40 questões de Caraúbas/PB)
+ou comece com banco vazio.
+
+Guarde a pasta BancoQuestoes, que aparece ao lado do executável. Ela contém
+suas questões, respostas e anexos. Antes de atualizar, feche o programa:
+extraia a nova versão e copie a pasta BancoQuestoes antiga para junto do
+novo executável. Mantenha uma cópia dessa pasta para backup.
