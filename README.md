@@ -151,7 +151,6 @@ temporário separado, com rodízio de matérias, dias de pausa e evolução simu
 
 (Também funciona com `pytest`.)
 
-Para publicar uma cópia do código, veja o [passo a passo para o GitHub](docs/PUBLICAR_NO_GITHUB.md).
 
 O importador de provas por PDF está previsto. A ideia é extrair texto e alternativas
 localmente e mostrar uma prévia para conferência, sem exigir conta ou serviço pago.
